@@ -3,4 +3,5 @@
 - [x] Convert homepage static banner to React Component
 - [ ] Convert inline styling to Emotion Styling (CSS in JS)
 - [ ] Remove duplicate banner code from index and home templates 
-- [ ] Fix "template not found" when access with root URL
+- [x] Fix "template not found" when access with root URL
+- [ ] Add link on logo
